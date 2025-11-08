@@ -1,0 +1,22 @@
+# Archivos de compilación
+bin/
+obj/
+out/
+
+# Configuración local de usuario
+.vscode/
+*.user
+*.suo
+
+# Archivos generados por Visual Studio
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Certificados y secretos locales
+*.pfx
+*.key
+secrets.json
